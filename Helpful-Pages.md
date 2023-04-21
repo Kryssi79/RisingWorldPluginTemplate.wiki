@@ -2,6 +2,7 @@ Die auf dieser Seite aufgelisteten Links verweisen auf Seiten, deren Inhalt nich
 
 ## Hilfreiche Seiten (Deutsch)
 * [Rising World Forum - Diskussionen (neuen Version)](https://forum.rising-world.net/board/35-diskussionen-deutsch/)
+* [Deutsche Rising World Wiki](https://www.rising-world-wiki.de)
 
 
 ## Helpful Pages (English)
